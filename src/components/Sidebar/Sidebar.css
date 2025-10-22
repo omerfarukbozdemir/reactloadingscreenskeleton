@@ -1,0 +1,36 @@
+.sidebar{
+    width: 72px;
+    height: 100vh;
+    background-color: #212121;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+.menu-icon{
+    cursor: pointer;
+}
+.sidebar-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 15px;
+}
+.sidebar-item{
+    font-size: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 35px;
+    color: #909090;
+    cursor: pointer;
+    transition: 0.2s ease-in-out all;
+}
+.sidebar-item:hover{
+    color: white;
+}
+.sidebar-item.active{
+    color: white;
+}
+.sidebar-item > span{
+    margin-top: 5px;
+}

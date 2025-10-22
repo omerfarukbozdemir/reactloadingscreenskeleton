@@ -1,0 +1,90 @@
+.topbar{
+    width: 100%;
+    height: 56px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #202020;
+    position: sticky;
+    top: 0;
+    border: 1px solid #444;
+    z-index: 999;
+
+
+
+}
+.top-img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 40px;
+    cursor: pointer;
+
+}
+.top-left{
+    flex: 3;
+    display: flex;
+    align-items: center;
+}
+.top-left img{
+    height: 20px;
+    margin-left: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.logo{
+    height: 20px;
+}
+.logo-text{
+    font-weight: 500;
+    letter-spacing: -1px;
+    cursor: pointer;
+    font-size: 18px;
+}
+.top-center{
+    flex:6;
+    height: 32px;
+    margin-right: 80px;
+}
+.top-search{
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+.top-search > input{
+    width: 574px;
+    height: 30px;
+    border: none;
+    padding-left: 10px;
+    background: black;
+    color: white;
+}
+.top-search > input::placeholder{
+    font-size: 16px;
+    color: #888;
+}
+.top-search-icon-container{
+    height: 100%;
+    width: 65px;
+    background: #323232;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+.top-search-icon{
+    color: #777;
+}
+.top-right{
+    flex: 3;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.top-icon{
+    margin-right: 20px;
+    cursor: pointer;
+}
